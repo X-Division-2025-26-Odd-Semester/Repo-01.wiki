@@ -1,0 +1,2 @@
+[1].information sources- Search through internet and Youtube videos about photogrammetry [2].existing solutions to the problem- [3].DIY projects- DIY 3D SCANNER LINK - https://youtu.be/dwRMK9LzBBc?si=0-PecqgHQkLyGyoO [4]. all components & sub-components nedded for the the project would be CAMERA
+A MOVABLE STAND , A ROTATOR ON WHICH OBJECT IS PLACED , SCANNER ,
